@@ -5,7 +5,7 @@
 ![reward](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/adsikramlink/64-maze-blitz/reward.svg)
 
 Exact shortest-path solver for batches of grid mazes, written for the
-make.fun bounty "64-Maze Blitz: Fastest Python Solver Wins".
+[make.fun bounty "64-Maze Blitz: Fastest Python Solver Wins"](https://make.fun/bounty/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142).
 
 ## Problem
 
