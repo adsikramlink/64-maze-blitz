@@ -138,7 +138,7 @@ def _solve_one(rows, cols, grid_rows):
     # fewer than this many cells per layer.  The threshold grows with
     # grid area because a bitset layer costs O(area) word operations
     # in C, while a queue step costs O(1) Python work per cell.
-    slow_window = 32 * max(2, ncells // 3000)
+    corridor_limit = 32 * max(2, ncells // 3000)
     prev_remaining = avail.bit_count()
     window = 0
     while frontier:
@@ -158,7 +158,7 @@ def _solve_one(rows, cols, grid_rows):
             remaining = avail.bit_count()
             if (
                 remaining > 1200
-                and prev_remaining - remaining < slow_window
+                and prev_remaining - remaining < corridor_limit
                 and not _mostly_branching(avail, width)
             ):
                 return _queue_finish(
